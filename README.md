@@ -25,7 +25,7 @@ I care more about *how* something is built than just *that* it works.
 
 ## 📌 Highlighted Projects
 
-- 🎬 **MovieMatch** — Movie recommendation & matching app  
+- 🎬 **CineMatch** — Movie recommendation & matching app  
 - 🙂 **Mimic Analysis Project** — Emotion detection from facial expressions  
 - 🧪 Various experimental & learning-focused repositories
 
@@ -33,7 +33,8 @@ I care more about *how* something is built than just *that* it works.
 
 ## 🛠️ Tech Stack
 
-- Flutter / Dart  
+- Flutter / Dart
+- Rect JS
 - C++  
 - Python  
 - Firebase  
@@ -52,8 +53,8 @@ I care more about *how* something is built than just *that* it works.
 
 ## 📫 Contact
 
-- GitHub: https://github.com/cinaratac  
+- i.atakul05@gmail.com
 
 ---
 
-> This profile README reflects how I think and build — not just what I use.
+
