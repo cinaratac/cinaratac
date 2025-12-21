@@ -1,6 +1,6 @@
 # 👋 Hi, I'm **Çınar Atakul**
 
-Software developer focused on **mobile applications, AI-assisted projects, and clean code**.  
+Software developer focused on **mobile applications and clean code**.  
 I care more about *how* something is built than just *that* it works.
 
 ---
