@@ -1,20 +1,20 @@
-# 👋 Hi, I'm **Çınar Atakul**
+#Hi, I'm **Çınar Atakul**
 
 Software developer focused on **mobile applications and clean code**.  
 I care more about *how* something is built than just *that* it works.
 
 ---
 
-## 🧠 About Me
+##About Me
 
-- 📍 Based in Türkiye  
-- 📱 Mobile app development with **Flutter**
-- 🤖 Interested in **AI, image processing, and algorithms**
-- 🧩 Enjoy breaking down complex problems into simple solutions
+- Based in Türkiye  
+- Mobile app development with **Flutter**
+- Interested in **AI, image processing, and algorithms**
+- Enjoy breaking down complex problems into simple solutions
 
 ---
 
-## 🚀 What I Work On
+##What I Work On
 
 - Flutter-based mobile applications  
 - AI-assisted tools & experimental projects  
@@ -23,15 +23,15 @@ I care more about *how* something is built than just *that* it works.
 
 ---
 
-## 📌 Highlighted Projects
+##Highlighted Projects
 
 - 🎬 **CineMatch** — Movie recommendation & matching app  
-- 🙂 **Mimic Analysis Project** — Emotion detection from facial expressions  
-- 🧪 Various experimental & learning-focused repositories
+- **Mimic Analysis Project** — Emotion detection from facial expressions  
+- Various experimental & learning-focused repositories
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 - Flutter / Dart
 - Rect JS
@@ -42,7 +42,7 @@ I care more about *how* something is built than just *that* it works.
 
 ---
 
-## 🧭 Development Philosophy
+## Development Philosophy
 
 - Readable > clever  
 - Minimal abstractions  
@@ -51,7 +51,7 @@ I care more about *how* something is built than just *that* it works.
 
 ---
 
-## 📫 Contact
+## Contact
 
 - i.atakul05@gmail.com
 
