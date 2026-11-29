@@ -17,7 +17,7 @@
 
 ---
 
-## 🚀 Featured projects
+##  Featured projects
 
 | Project | What it is | Stack |
 |---|---|---|
@@ -26,7 +26,7 @@
 |  **CineMatch** | Movie recommendation and matching app ([bot](https://github.com/cinaratac/cinematchbotai)) | Flutter · Python |
 |  **Mimic Analysis** | Emotion detection from facial expressions | Python · image processing |
 
-## 🛠 What I work on
+##  What I work on
 
 -  Flutter mobile apps with Firebase and backend integrations
 -  AI-assisted tools and experimental projects
