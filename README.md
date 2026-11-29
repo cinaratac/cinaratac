@@ -21,19 +21,19 @@
 
 | Project | What it is | Stack |
 |---|---|---|
-| ✏️ **Drawn Days** | A drawing journal app: one small doodle for each day, shown on a month calendar and widgets. On the App Store. | Flutter |
-| 🎬 **[App Promo Studio](https://github.com/cinaratac/app-promo-studio)** | Open source. Turns real app screenshots into animated promo videos and Instagram stories, with a local approval panel and scheduled publishing. | Python · OpenCV · ffmpeg |
-| 🍿 **CineMatch** | Movie recommendation and matching app ([bot](https://github.com/cinaratac/cinematchbotai)) | Flutter · Python |
-| 🙂 **Mimic Analysis** | Emotion detection from facial expressions | Python · image processing |
+|  **Drawn Days** | A drawing journal app: one small doodle for each day, shown on a month calendar and widgets. On the App Store. | Flutter |
+|  **[App Promo Studio](https://github.com/cinaratac/app-promo-studio)** | Open source. Turns real app screenshots into animated promo videos and Instagram stories, with a local approval panel and scheduled publishing. | Python · OpenCV · ffmpeg |
+|  **CineMatch** | Movie recommendation and matching app ([bot](https://github.com/cinaratac/cinematchbotai)) | Flutter · Python |
+|  **Mimic Analysis** | Emotion detection from facial expressions | Python · image processing |
 
 ## 🛠 What I work on
 
-- 📱 Flutter mobile apps with Firebase and backend integrations
-- 🤖 AI-assisted tools and experimental projects
-- 🖼 Image processing and facial expression analysis
-- 🧮 Algorithms and problem solving ([Project Euler](https://github.com/cinaratac/projecteuler), [C++ algorithms](https://github.com/cinaratac/c-algorithmsandproblems))
+-  Flutter mobile apps with Firebase and backend integrations
+-  AI-assisted tools and experimental projects
+-  Image processing and facial expression analysis
+-  Algorithms and problem solving ([Project Euler](https://github.com/cinaratac/projecteuler), [C++ algorithms](https://github.com/cinaratac/c-algorithmsandproblems))
 
-## 💡 How I build
+## How I build
 
 ```text
 readable   > clever
@@ -42,6 +42,6 @@ honest     documentation
 learning   by building
 ```
 
-## 📫 Contact
+##  Contact
 
-📍 Istanbul, Türkiye · ✉️ [i.atakul05@gmail.com](mailto:i.atakul05@gmail.com)
+Istanbul, Türkiye ·  [i.atakul05@gmail.com](mailto:i.atakul05@gmail.com)
